@@ -1,0 +1,25 @@
+{
+  "version": "2025-2026",
+  "part": "301-318",
+  "disclaimer": "Practice revision content only - not official CITB bank",
+  "questions": [
+    {"id":301,"question":"You are using a substance with a long-term health hazard symbol. What does this mean?","options":["It can cause serious health effects over time","It is flammable","It is explosive","It is corrosive"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":302,"question":"What should you do if you suspect exposure to a long-term hazardous substance?","options":["Report it and seek medical advice","Ignore it","Continue working","Wash with soap only"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":303,"question":"You are using a substance with a gas under pressure symbol. What is the main risk?","options":["It may explode if heated","It is flammable","It is toxic","All of these"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":304,"question":"What should you do with compressed gas cylinders?","options":["Store them lying down","Store them upright and secured","Leave them in the sun","Use them without a regulator"],"correct":1,"correctAnswer":"B","category":"Hazardous substances"},
+    {"id":305,"question":"You are using a substance with an explosive symbol. What should you avoid?","options":["Using it near heat or sparks","Storing it in a cool place","Using it in a well-ventilated area","Wearing gloves"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":306,"question":"What should you do if you are unsure about a hazardous substance?","options":["Ask your supervisor","Use it anyway","Read the label","All of these"],"correct":3,"correctAnswer":"D","category":"Hazardous substances"},
+    {"id":307,"question":"You are using a substance with an oxidising symbol. What should you avoid?","options":["Contact with flammable materials","Using water","Storing it in a cool place","Wearing gloves"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":308,"question":"What should you do if a hazardous substance gets in your eyes?","options":["Rinse with water for at least 15 minutes","Rub them","Ignore it","See a doctor later"],"correct":0,"correctAnswer":"A","category":"First aid"},
+    {"id":309,"question":"You are using a substance with a toxic symbol. What is the main danger?","options":["It can cause serious health problems","It is flammable","It is corrosive","It is explosive"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":310,"question":"What should you do with used PPE contaminated with hazardous substances?","options":["Reuse it","Dispose of it as hazardous waste","Wash it and reuse","Throw it in the general skip"],"correct":1,"correctAnswer":"B","category":"PPE"},
+    {"id":311,"question":"You are using a substance that is harmful to the environment. What should you do?","options":["Allow it to enter drains","Prevent spills and dispose of correctly","Use more than needed","Ignore the label"],"correct":1,"correctAnswer":"B","category":"Hazardous substances"},
+    {"id":312,"question":"What is the purpose of a safety data sheet (SDS)?","options":["To provide information on hazards and safe use","To record accidents","To plan site layout","To order materials"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":313,"question":"You are using a substance labelled 'irritant'. What can it cause?","options":["Skin irritation or respiratory problems","Explosion","Fire","All of these"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":314,"question":"What should you do if you spill a hazardous substance on your skin?","options":["Wash it off immediately with water","Ignore it","Rub it in","Use a solvent"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":315,"question":"You are using a substance with a gas cylinder symbol. What is the main risk?","options":["It is under pressure","It is flammable","It is toxic","All of these"],"correct":3,"correctAnswer":"D","category":"Hazardous substances"},
+    {"id":316,"question":"What should you do before using a hazardous substance?","options":["Read the label and COSHH assessment","Wear any PPE","Ask a colleague","Ignore the instructions"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":317,"question":"You are using a substance that is carcinogenic. What is the main danger?","options":["It can cause cancer","It is flammable","It is corrosive","It is explosive"],"correct":0,"correctAnswer":"A","category":"Hazardous substances"},
+    {"id":318,"question":"What should you do if you are exposed to a carcinogenic substance?","options":["Continue working","Report it and seek medical advice","Ignore it","Wash with soap only"],"correct":1,"correctAnswer":"B","category":"Hazardous substances"}
+  ]
+}
